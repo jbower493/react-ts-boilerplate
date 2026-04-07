@@ -1,3 +1,10 @@
+import { Outlet } from "react-router";
+
 export function Dashboard() {
-  return <div>dashboard</div>;
+  return (
+    <div>
+      dashboard
+      <Outlet />
+    </div>
+  );
 }
